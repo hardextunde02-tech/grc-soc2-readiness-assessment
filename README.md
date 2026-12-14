@@ -1,0 +1,1 @@
+# grc-soc2-readiness-assessment
